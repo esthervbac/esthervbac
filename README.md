@@ -16,7 +16,7 @@ Desenvolvedora Full Stack com experiência em React.js, Node.js e TypeScript.
 - CRUD API de Lista de Mercado
 - APP de Lista de Mercado
 - Kanban Flow
-- Ecommerce
+- Loja Ecommerce
 
 ## Contato
 LinkedIn: https://www.linkedin.com/in/esther-valentim-bacelar/ |
