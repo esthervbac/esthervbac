@@ -8,7 +8,7 @@ Atuo desde o desenvolvimento de interfaces responsivas e centradas na experiênc
 
 ## 🛠️ Stack Tecnológica
 
-* **Front-end:** React.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Design Responsivo
+* **Front-end:** React.js, TypeScript, Next.js, Angular, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Design Responsivo
 * **Back-end:** Node.js, Express.js, APIs REST, Autenticação e Integrações
 * **Bancos de Dados:** PostgreSQL, MongoDB
 * **Cloud & Ferramentas:** AWS (S3, CloudWatch / Logs), Git, GitHub, Docker, CI/CD, Scrum / Kanban
